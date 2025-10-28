@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        .form-group { margin-bottom: 25px; }
+        .form-group label { display: block; margin-bottom: 10px; font-weight: bold; }
+        .form-group input { width: 400px; padding: 12px; border: 2px solid #ccc; border-radius: 6px; }
+        button { padding: 15px 20px; background-color: #062767; color: white; border: none; border-radius: 6px; cursor: pointer; }
+        input:invalid { border-color: black; }
+    </style>
+</head>
+<body>
+    <form action="submit-registration" method="post">
+        <div class="form-group">
+            <label for="name">სახელი</label>
+            <input type="text" id="name" placeholder="შეიყვანე სახელი" required />
+        </div>
+         <div class="form-group"> 
+            <label for="lastname">გვარი</label>
+            <input type="text" id="lastname" placeholder="შეიყვანე გვარი" required />
+        </div>
+         <div class="form-group">
+            <label for="date">დაბადების თარიღი</label>
+            <input type="date" id="date"  required />
+        </div>
+         <div class="form-group">
+            <label for="tel">ტელეფონი</label>
+            <input type="tel" id="tel" placeholder="შეიყვანე ტელეფონის ნომერი" required maxlength="9" minlength="9"/>
+        </div>
+         <div class="form-group">
+            <label for="password">პაროლი</label>
+            <input type="password" id="password" placeholder="შეიყვანე პაროლი" required minlength="8"/>
+        </div>
+         <div class="form-group">
+            <label for="confrim_password">გაიმეორე პაროლი</label>
+            <input type="password" id="confrim_password" placeholder="გაიმეორე პაროლი"  required minlength="8" />
+        </div>
+        <div class="form-group">
+            <button>რეგისტრაცია</button>
+        </div>
+    </form>
+</body>
+</html>
